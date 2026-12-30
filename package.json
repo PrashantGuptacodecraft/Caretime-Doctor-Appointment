@@ -1,0 +1,26 @@
+{
+  "name": "caretime",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Caretime - Online Doctor Appointment System (Express + React + SQLite/MySQL)",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "build": "node scripts/copy-assets.js",
+    "start": "node server.js",
+    "test": "node tests.js && node verify.js",
+    "test:csv": "node run-tests.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "bootstrap": "^5.3.3",
+    "express": "^5.3.0",
+    "htm": "^3.1.1",
+    "jsonwebtoken": "^9.0.3",
+    "mysql2": "^3.27.0",
+    "nodemailer": "^11.4.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  }
+}
